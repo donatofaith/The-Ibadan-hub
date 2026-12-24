@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>The Ibadan Hub</title>
+<meta name="claude:search" content="Website for The Ibadan Hub, an ads and media page in Ibadan, Nigeria. Visitors scroll past a photo collage of Mapo Hall, Cocoa House and the brown roofs, follow a yellow keke down a winding road past five services, read an old-newspaper history of the city, then write an advert request to send. Yellow, black and newsprint. Also called a landing page or media agency site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Newsreader:ital,opsz,wght@0,6..72,400..800;1,6..72,400..700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--y:#ffd00a;--k:#0d0c0a;--w:#fff;--paper:#efe5cd;--ink:#1b1712;--rust:#a4532a;--news:"Newsreader",Georgia,serif}
+*{box-sizing:border-box;min-width:0}html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--k);color:var(--w);font:400 17px/1.55 Archivo,"Arial",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}h2,h3{font-weight:850;font-stretch:112%;line-height:1;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(40px,7vw,92px)}h3{font-size:clamp(28px,3.4vw,44px)}a{color:inherit}
+.it{font-family:var(--news);font-style:italic;font-weight:450;letter-spacing:-.01em}
+.in{max-width:1240px;margin:auto}.band{padding:clamp(72px,10vw,150px) max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border:0;border-radius:99px;background:var(--y);color:var(--k);font:700 17px Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn.k{background:var(--k);color:var(--w)}.btn.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid #2b6cff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body id="top">
+
+<style>
+nav{position:fixed;z-index:20;top:14px;left:50%;translate:-50% 0;width:min(1000px,calc(100% - 28px));display:flex;align-items:center;gap:26px;background:var(--k);border-radius:99px;padding:7px 7px 7px 12px;font-weight:600;font-size:15px}
+nav a{text-decoration:none}nav .lg{display:flex;align-items:center;gap:6px;margin-right:auto;font-weight:800;font-size:17px;letter-spacing:-.02em}nav img{width:44px;height:44px;border-radius:50%}nav>a:not(.lg):not(.btn):hover{color:var(--y)}nav .btn{min-height:44px;font-size:15px;padding:8px 20px}
+#snd{display:flex;align-items:center;gap:9px;min-height:44px;border:0;border-radius:99px;background:#fff;color:var(--k);font:700 15px Archivo,Arial,sans-serif;padding:8px 16px;cursor:pointer;margin-right:-18px}
+#snd i{display:flex;align-items:center;gap:3px;height:20px}#snd i::before,#snd i::after,#snd b{content:"";width:4px;height:7px;border-radius:2px;background:currentColor}#snd b{height:16px}
+#snd.on i::before{animation:eq .7s ease-in-out infinite alternate}#snd.on b{animation:eq .5s -.3s ease-in-out infinite alternate}#snd.on i::after{animation:eq .6s -.15s ease-in-out infinite alternate}@keyframes eq{from{height:5px}to{height:20px}}#snd:not(.on){animation:pu 2.2s ease-out infinite}@keyframes pu{0%{box-shadow:0 0 0 0 #fffb}70%,to{box-shadow:0 0 0 14px #fff0}}#snd.off{animation:none}
+@media(max-width:720px){nav>a:not(.lg):not(.btn){display:none}nav{gap:18px}#snd{width:44px;padding:0;justify-content:center;margin-right:-10px}#snd span{position:absolute;clip-path:inset(50%)}}
+@media(max-width:400px){nav .lg{font-size:15px}nav .btn{padding:8px 15px}}
+</style>
+<nav aria-label="Main"><a class="lg" href="#top"><img src="logo.png" alt="">The Ibadan Hub</a><a href="#road">Services</a><a href="#city">Our city</a><button id="snd" type="button" aria-pressed="false"><i><b></b></i><span>Play sound</span></button><a class="btn" href="#book">Advertise</a></nav>
+<audio id="au" src="ibadan.mp3" loop preload="auto"></audio>
+
+<style>
+.hero{--h:clamp(640px,100svh,1100px);position:relative;height:var(--h);overflow:clip;background:linear-gradient(#ffd00a 25%,#ffb51c 60%);color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#b9750026 1.1px,#0000 1.5px) 0 0/7px 7px}
+.hero img{position:absolute;max-width:none;left:50%;translate:-50% 0;will-change:transform}
+.hero h1{position:absolute;z-index:1;top:calc(var(--h)*.105);left:0;right:0;text-align:center;color:var(--k);font-weight:900;font-stretch:118%;font-size:min(20.5vw,calc(var(--h)*.42));line-height:1.12;letter-spacing:-.055em;white-space:nowrap}
+.i-c{z-index:4;height:calc(var(--h)*.45);top:calc(var(--h)*.2);margin-left:min(28vw,calc(var(--h)*.5));-webkit-mask:linear-gradient(#000 84%,#0000);mask:linear-gradient(#000 84%,#0000)}
+.i-r{z-index:3;width:max(100%,calc(var(--h)*1.75));top:calc(var(--h)*.405)}
+.i-m{z-index:4;height:calc(var(--h)*.41);top:calc(var(--h)*.31);filter:drop-shadow(0 14px 14px #2a120699)}
+.i-s{z-index:5;width:max(101%,calc(var(--h)*1.7));top:calc(var(--h)*.625);filter:drop-shadow(0 -6px 12px #2a120677)}
+.hero .cp{position:absolute;z-index:6;inset:auto 0 0;padding:80px max(5vw,18px) clamp(24px,4svh,42px);text-align:center;background:linear-gradient(#0d0c0a00,#0d0c0aa8 45%,#0d0c0af5)}
+.cp .it{font-size:clamp(40px,5.4vw,80px);line-height:1.05}.cp p+p{margin:12px auto 0;font-size:clamp(17px,1.5vw,21px);max-width:32em;text-wrap:balance}
+@media(max-width:720px){.hero h1{font-size:21vw;top:88px}.i-r{top:calc(var(--h)*.25);width:230vw}.i-c{height:calc(var(--h)*.27);top:calc(var(--h)*.195);margin-left:33vw}.i-m{height:auto;width:88vw;top:calc(var(--h)*.29)}.i-s{width:250vw;top:calc(var(--h)*.535)}.hero .cp{padding-top:130px;background:linear-gradient(#0d0c0a00,#0d0c0ae0 40%,#0d0c0a)}}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+</style>
+<header class="hero"><h1 lang="yo">ÌBÀDÀN</h1>
+<img class="i-c" src="cocoa.webp" alt="Cocoa House, with a yellow banner that reads Your business here" data-p=".2"><img class="i-r" src="roofs.webp" alt="The brown rooftops of Ibadan" data-p=".15"><img class="i-m" src="mapo.webp" alt="Mapo Hall seen from above" data-p=".07"><img class="i-s" src="steps.webp" alt="The gate and wide steps of Mapo Hall, with kekes on the road below" data-p="0">
+<div class="cp"><p class="it" lang="yo">Ọmọ Ìbàdàn, ẹ káàbọ̀.</p><p>We put your business, your event and your story in front of the people of Ibadan.</p></div></header>
+
+<style>
+.tp{position:relative;z-index:7;height:150px;overflow:clip;background:var(--k)}
+.tp div{position:absolute;left:-4%;width:108%;overflow:hidden;white-space:nowrap;font-weight:800;font-stretch:115%}
+.tp .a{top:52px;rotate:-2.4deg;background:#fff;color:var(--k);padding:9px 0;font-size:20px}.tp .b{top:44px;rotate:2deg;background:var(--y);color:var(--k);padding:12px 0;font-size:25px}
+.tp span{display:inline-block;animation:mq 70s linear infinite}.tp .a span{animation-direction:reverse}@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="tp" aria-hidden="true"><div class="a"><span id="m1"></span></div><div class="b"><span id="m2"></span></div></div>
+
+<style>
+.road{position:relative;background:var(--k);padding:clamp(60px,8vw,110px) max(5vw,18px) 220px;overflow:clip}
+.road .hd{text-align:center;position:relative;z-index:2}.road .hd h2{max-width:11em;margin:auto}.road .hd p{margin:20px auto 0;font-size:clamp(22px,2.3vw,30px);color:#e6dfce}
+#rd{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0}
+.stops{position:relative;z-index:2;padding-top:400px;display:grid;gap:clamp(150px,16vw,230px)}
+.stop{width:min(47%,540px);filter:drop-shadow(0 18px 24px #000a);transition:transform .9s cubic-bezier(.2,.8,.2,1),filter .7s,opacity .7s}.stop:nth-child(even){justify-self:end}
+.stop.pre{transform:translateY(70px) rotate(-3deg);filter:blur(9px);opacity:.35}.stop:nth-child(even).pre{transform:translateY(70px) rotate(3deg)}
+.stop>div{background:var(--paper);color:var(--ink);padding:18px 18px 42px}
+.pc{position:relative;aspect-ratio:480/310;overflow:hidden;background:#ffc814}.pc img{position:absolute;max-width:none}
+.stop .t{padding:22px 8px 0}.stop .n{font-size:16px;font-weight:700;color:#8a3d17;margin-bottom:6px}.stop .q{font-size:25px;line-height:1.15;margin:12px 0 10px}.stop ul{margin-top:16px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:7px}.stop li{border:1.5px solid var(--ink);border-radius:99px;padding:3px 13px;font-size:15px;font-weight:600}
+.vf{position:absolute;inset:16px;--c:#fff;background:linear-gradient(var(--c) 0 0) 0 0/34px 4px,linear-gradient(var(--c) 0 0) 0 0/4px 34px,linear-gradient(var(--c) 0 0) 100% 0/34px 4px,linear-gradient(var(--c) 0 0) 100% 0/4px 34px,linear-gradient(var(--c) 0 0) 0 100%/34px 4px,linear-gradient(var(--c) 0 0) 0 100%/4px 34px,linear-gradient(var(--c) 0 0) 100% 100%/34px 4px,linear-gradient(var(--c) 0 0) 100% 100%/4px 34px;background-repeat:no-repeat}
+.vf b{position:absolute;left:16px;bottom:12px;color:#fff;font-size:15px;display:flex;gap:7px;align-items:center;text-shadow:0 1px 4px #000}.vf b::before{content:"";width:12px;height:12px;border-radius:50%;background:#e5281b;animation:bl 1.4s steps(2) infinite}@keyframes bl{50%{opacity:.2}}
+.ph{position:absolute;left:50%;top:7%;width:43%;aspect-ratio:9/18;translate:-50% 0;rotate:5deg;background:var(--k);border-radius:26px;padding:8px;box-shadow:0 14px 30px #0008}.ph div{position:relative;height:100%;border-radius:19px;overflow:hidden}.ph img{width:135%;left:-17%;top:0;animation:pan 14s ease-in-out infinite alternate}@keyframes pan{to{transform:translateY(-34%)}}
+.ph i{position:absolute;left:50%;top:34%;translate:-50% -50%;width:62px;height:62px;border-radius:50%;background:var(--y)}.ph i::after{content:"";position:absolute;left:24px;top:18px;border:solid #0000;border-width:13px 0 13px 21px;border-left-color:var(--k)}
+.bb{position:absolute;inset:0;background:radial-gradient(circle at 40% 30%,#c98a4a,#7a3d1c)}.iso{position:absolute;left:50%;top:53%;width:94%;aspect-ratio:1.12;transform:translate(-50%,-50%) rotateX(48deg) rotateZ(-34deg);display:grid;grid-template:repeat(4,1fr)/repeat(4,1fr);gap:3.4%}
+.iso>div{position:relative;display:grid;place-items:center;border-radius:9px;overflow:hidden;box-shadow:-1px 1px 0 #0003,-3px 3px 0 #1a0d0666,-14px 18px 20px #1a0d0699}.pc .iso img{position:static;width:50%}
+.k1{grid-area:1/1/2/3;background:#0d0c0a}.k2{grid-area:2/1/3/3;background:#ffd00a}.pc .k1 img,.pc .k2 img{width:30%}.k3{grid-area:1/3/4/5;background:linear-gradient(#ffd00a 55%,#ffb51c)}.pc .k3 img{width:92%;margin-top:34%}.k3 p{position:absolute;top:7%;font-weight:900;font-stretch:118%;font-size:clamp(26px,3.6vw,50px);letter-spacing:-.05em;color:#0d0c0a}
+.k4{grid-area:3/1/4/2;background:#fff;color:#0d0c0a;font-weight:900;font-stretch:115%;font-size:clamp(26px,3.4vw,46px)}.k5{grid-area:4/1/5/3}.stop .iso .k5{grid-template-columns:repeat(4,1fr)}.k5 i{width:100%;height:100%;background:#0d0c0a}.k5 i:nth-child(2){background:#ffd00a}.k5 i:nth-child(3){background:#fff}.k5 i:nth-child(4){background:#a4532a}
+.k6{grid-area:3/2/4/3;background:#0d0c0a}.stop .iso .k6{border-radius:26%}.k7{grid-area:4/3/5/4;background:#efe5cd;align-content:center;gap:2px;font-size:clamp(9px,.95vw,13px);line-height:1.15;text-align:center}.k7 b{font-weight:850;letter-spacing:-.02em}.k8{grid-area:4/4/5/5;background:#ffd00a}.stop .iso .k8{border-radius:50%}
+.gb{position:absolute;right:5%;bottom:12%;background:var(--y);color:var(--k);padding:12px 22px 15px;border-radius:20px 20px 20px 0;font-size:clamp(25px,2.6vw,36px);line-height:1;rotate:3deg}
+@media(max-width:760px){.stop{width:86%}.stops{padding-top:270px;gap:170px}.stop>div{padding:11px 11px 32px}}
+</style>
+<section class="road" id="road"><svg id="rd" aria-hidden="true"></svg>
+<div class="hd"><h2>Start with us and reach your people</h2><p class="it">Each of our services is a way to reach Ibadan.</p></div>
+<div class="stops in" id="stops"></div></section>
+
+<style>
+.city{position:relative;background:#e9ddc0 radial-gradient(circle at 20% 10%,#f6eed9,#0000 55%);color:var(--ink);font-family:var(--news);padding-top:clamp(70px,8vw,120px);z-index:3;margin-top:-60px}
+.city .mh{text-align:center;border-bottom:5px double var(--ink);padding-bottom:12px}.mh p:first-child{font:400 clamp(46px,10vw,132px)/1 UnifrakturMaguntia,var(--news)}
+.dl{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 20px;border-top:1.5px solid;margin-top:14px;padding-top:9px;font-size:16px}
+.city h2{font-family:var(--news);font-weight:800;font-stretch:100%;letter-spacing:-.04em;font-size:clamp(42px,8.2vw,116px);line-height:.92;text-align:center;margin:32px 0 30px}
+.fp{display:grid;grid-template-columns:1fr 1.75fr 1fr;gap:28px;align-items:stretch}.fp>*+*{border-left:1px solid #1b171255;padding-left:28px}
+.fp p{font-size:19px;line-height:1.48}.fp p+p{margin-top:12px}.fp .dc::first-letter{font-size:74px;line-height:.78;float:left;padding:7px 8px 0 0;font-weight:800}
+figure{margin:0}figure img{width:100%;display:block;border:2px solid var(--ink);aspect-ratio:1/.8;object-fit:cover;object-position:50% 100%}figcaption{font-size:16px;font-style:italic;margin-top:8px}
+.ad{border:3px solid var(--ink)!important;padding:22px 18px!important;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:18px;background:var(--y);rotate:1.4deg;font-family:Archivo,Arial,sans-serif}.ad b{font-size:clamp(34px,3.6vw,54px);line-height:.92;font-weight:900;letter-spacing:-.045em}.ad p{font-size:17px!important}
+@media(max-width:900px){.fp{grid-template-columns:1fr}.fp>*+*{border-left:0;padding-left:0}.fp figure{order:-1}}@media(max-width:600px){.dl{justify-content:center}}
+.tear{position:absolute;left:0;top:-27px;width:100%;height:28px;fill:#f0e6cd}
+.wall{overflow-x:clip;position:relative;background:var(--k);z-index:4;padding-top:clamp(90px,10vw,140px)}.wall .tear{top:-1px;scale:1 -1;fill:#e9ddc0}
+.wall h2{text-align:center;line-height:1.1;margin-bottom:clamp(50px,6vw,90px);display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px}
+.cut{display:inline-block;padding:.05em .2em .09em;letter-spacing:-.03em;line-height:1;filter:drop-shadow(0 4px 5px #0007)}
+.cl{display:grid;grid-template-columns:repeat(12,1fr);gap:54px 0;align-items:start}
+.cl article{position:relative;rotate:var(--r);filter:drop-shadow(0 16px 18px #000b);transition:rotate .9s cubic-bezier(.2,.8,.2,1),translate .9s cubic-bezier(.2,.8,.2,1)}.cl article.pre{rotate:calc(var(--r)*6);translate:var(--dx,0) 90px}.cl article:hover{rotate:0deg;z-index:3}
+.cl .o{background:#fffdf4}.cl .p{background:var(--bg,#e4d8ba);color:var(--fg,var(--ink));padding:34px 32px 38px;font-family:var(--news)}
+.cl article::after{content:"";position:absolute;z-index:2;top:-14px;left:var(--tl,42%);width:112px;height:32px;rotate:var(--tr,-4deg);background:#ffd00ad9}
+.yr{display:flex;gap:3px;font-size:clamp(50px,5.4vw,78px);margin-bottom:16px}.cl img{width:100%;display:block;margin-bottom:14px}.cl h3{font:800 clamp(27px,2.6vw,38px)/1.02 var(--news);letter-spacing:-.025em;margin-bottom:10px}.cl p{font-size:17.5px;line-height:1.45}.cl .cc{columns:2 210px;column-gap:24px}.cl small{display:block;font-size:15px;font-style:italic;margin:-6px 0 12px;opacity:.8}
+@media(max-width:820px){.cl article{grid-column:1/-1!important;margin:0!important}.cl{gap:46px 0}.cl .p{padding:30px 22px 32px}}
+</style>
+<section class="city band" id="city"><svg class="tear tz" preserveAspectRatio="none" viewBox="0 0 1000 28" aria-hidden="true"></svg><div class="in">
+<div class="mh"><p>The Ibadan Hub</p><div class="dl"><span>Ibadan, Oyo State</span><span>The history edition</span><span>Free to every Ọmọ Ìbàdàn</span></div></div>
+<h2>War camp becomes a city of firsts</h2>
+<div class="fp"><div><p class="dc">Ibadan did not begin with a palace. It began in 1829 as a camp for warriors from Oyo, Ife and Ijebu, who chose these hills because they were easy to defend.</p><p>Traders followed the warriors. Markets followed the traders. The camp never packed up.</p><p>One hundred years later the town built itself a hall on top of Mapo Hill. It took four years, and it can still be seen from most of the city.</p></div>
+<figure><img src="n-mapo.webp" alt="Mapo Hall and its tall columns, printed like an old newspaper photo" loading="lazy"><figcaption>Mapo Hall, opened in 1929.</figcaption></figure>
+<div class="ad"><b>This space could be yours</b><p>Ibadan has been a market town for almost 200 years. Come and sell something.</p><a class="btn k" href="#book">Place an advert</a></div></div></div></section>
+<section class="wall band"><svg class="tear tz" preserveAspectRatio="none" viewBox="0 0 1000 28" aria-hidden="true"></svg><div class="in"><h2 id="wh" aria-label="How we got here"></h2><div class="cl" id="cl"></div></div></section>
+
+<style>
+.book{background:var(--y);color:var(--k)}.book .in{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:center}
+.book h2+p{margin:20px 0 30px;font-size:19px;max-width:32em}.book label,.book legend{font-weight:700;display:block;margin-bottom:7px;padding:0}.book fieldset{border:0;padding:0;margin:0 0 20px}
+.book input[type=text],.book textarea{width:100%;min-height:54px;border:2px solid var(--k);border-radius:14px;background:#fff;color:var(--k);font:16px/1.4 Archivo,Arial,sans-serif;padding:14px 16px;margin-bottom:20px}
+.ch{display:flex;flex-wrap:wrap;gap:8px}.ch label{margin:0;position:relative}.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}.ch span{display:flex;align-items:center;min-height:44px;border:2px solid var(--k);border-radius:99px;padding:4px 18px}.ch input:checked+span{background:var(--k);color:var(--y)}.ch input:focus-visible+span{outline:3px solid #2b6cff;outline-offset:3px}
+.dm{background:var(--k);color:#fff;border-radius:34px;padding:20px 20px 26px}.dm .to{display:flex;align-items:center;gap:10px;padding-bottom:16px;border-bottom:1px solid #ffffff2e;line-height:1.25}.dm .to small{color:#cfc9ba;font-size:14px;display:block}.dm img{width:42px;border-radius:50%}
+.dm .ms{background:var(--y);color:var(--k);border-radius:22px 22px 6px 22px;padding:16px 18px;margin:24px 0 24px 10%;min-height:150px;white-space:pre-wrap;overflow-wrap:anywhere}.dm .btn{width:100%}.dm .row{gap:12px}.dm>small{display:block;font-size:15px;color:#cfc9ba;margin-top:16px;min-height:3em}
+@media(max-width:820px){.book .in{grid-template-columns:1fr}}
+footer{position:relative;background:var(--k);overflow:clip;padding:clamp(60px,8vw,110px) max(5vw,18px) 0}
+footer .bye{font-size:clamp(84px,17vw,250px);line-height:1;color:var(--y);text-align:center}footer .bye+p{text-align:center;font-size:clamp(18px,1.7vw,23px);margin:14px auto 0;max-width:28em;text-wrap:balance}
+.so{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);margin:clamp(40px,5vw,70px) auto 0;border:2px solid #fff3;border-radius:28px;overflow:hidden;background:#0d0c0ae6}
+.so a{display:grid;gap:4px;padding:26px 28px 28px;text-decoration:none;transition:background .25s,color .25s}.so a+a{border-left:2px solid #fff3}.so b{font-size:clamp(26px,2.7vw,40px);font-weight:850;font-stretch:112%;letter-spacing:-.035em;line-height:1.05}.so span{overflow-wrap:anywhere;opacity:.85}.so a:hover{background:var(--y);color:var(--k)}
+footer .ae{position:relative;margin:-70px calc(max(5vw,18px)*-1) 0;height:clamp(300px,38vw,560px);background:linear-gradient(#0d0c0a,#0d0c0a00 45%,#0d0c0a00 60%,#0d0c0af2),url(aerial.webp) 50% 100%/cover}
+footer .c{position:absolute;inset:auto max(5vw,18px) 0;padding:0 0 20px;font-size:15px;display:flex;justify-content:space-between;align-items:end;gap:6px 26px;flex-wrap:wrap}footer .c a{padding:6px 0;display:inline-block}
+details{max-width:640px}summary{cursor:pointer;padding:6px 0}details p{background:#0d0c0af2;padding:14px 16px;border-radius:12px;line-height:1.5}
+@media(max-width:760px){.so{grid-template-columns:1fr}.so a+a{border-left:0;border-top:2px solid #fff3}.so a{padding:18px 22px}footer .ae{height:440px}}
+</style>
+<section class="book band" id="book"><div class="in"><form id="f"><h2>Tell Ibadan about it</h2><p>Fill this in and we write the message for you. It comes straight to us on Instagram or by email.</p>
+<label for="biz">Your name or business</label><input type="text" id="biz" autocomplete="organization" placeholder="Business name">
+<fieldset><legend>What do you need?</legend><div class="ch" id="need"></div></fieldset>
+<label for="more">Anything we should know?</label><textarea id="more" rows="3" placeholder="Dates, location, budget, what you sell"></textarea></form>
+<div class="dm"><div class="to"><img src="logo.png" alt=""><span><b>theibadanhub</b><small>Your message to us</small></span></div><p class="ms" id="ms" aria-live="polite"></p><div class="row"><a class="btn" id="ig" href="https://www.instagram.com/theibadanhub/" target="_blank" rel="noopener">Copy and open Instagram</a><a class="btn o" id="em" href="mailto:ibadanadverthub@gmail.com">Send by email</a></div><small id="st" role="status">On Instagram, tap Message and paste. Our email is ibadanadverthub@gmail.com</small></div></div></section>
+<footer><p class="it bye" lang="yo">Ó dàbọ̀.</p><p>Ibadan business, Ibadan gist. Come and say hello before you go.</p>
+<div class="so in"><a href="https://www.instagram.com/theibadanhub/" target="_blank" rel="noopener"><b>Instagram</b><span>@theibadanhub</span></a><a href="https://www.facebook.com/theibadanhub" target="_blank" rel="noopener"><b>Facebook</b><span>The Ibadan Hub</span></a><a href="mailto:ibadanadverthub@gmail.com"><b>Email</b><span>ibadanadverthub@gmail.com</span></a></div>
+<div class="ae"><div class="c"><span>© 2026 The Ibadan Hub. Ibadan and beyond.</span><details><summary>Photo credits</summary><p>Mapo Hall, rooftops, road and keke: Ayorinde Ogundele. Cocoa House: Omoeko Media and Babbiedon. Mapo Hall columns: Comiconomist001. University gate: Lightshot1. Yoruba wedding: Fhadekhemmy. All from Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, cropped, cut out and recoloured. Engraving of Ibadan from "Seventeen Years in the Yoruba Country", public domain. Music: made for The Ibadan Hub.</p></details><a href="#top">Back to the top</a></div></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let sd=7;const R=()=>(sd=(sd*16807)%2147483647)/2147483647,rr=(a,b)=>a+R()*(b-a);
+$('m1').textContent='Mokola ✦ Dugbe ✦ Bodija ✦ Challenge ✦ Beere ✦ Agodi ✦ Ojoo ✦ Molete ✦ Apata ✦ Iwo Road ✦ Ring Road ✦ Sango ✦ Oje ✦ Akobo ✦ '.repeat(6);
+$('m2').textContent='Trying to reach more customers in Ibadan? ✦ Posting every day but getting no customers? ✦ Wanna advertise? DM us ✦ '.repeat(8);
+const pic=['<img src="aerial.webp" alt="" style="width:160%;left:-30%;top:0"><img src="cocoa.webp" alt="Cocoa House with a banner that reads Your business here" style="width:62%;left:19%;top:-60%">',
+'<img src="event.webp" alt="A Yoruba bride under a gold veil with friends in blue gele" style="width:100%;top:0"><div class="vf"><b>REC</b></div>',
+'<img src="aerial.webp" alt="" style="width:170%;left:-30%;top:-4%;filter:brightness(.62)"><div class="ph"><div><img src="reel.webp" alt="A short video of Mapo Hall from the air"><i></i></div></div>',
+'<div class="bb"><div class="iso"><div class="k1"><img src="ib.webp" alt="The Ibadan Hub logo on a black business card"></div><div class="k2"><img src="ib-k.webp" alt=""></div><div class="k3"><img src="mapo.webp" alt=""><p lang="yo">Ìbàdàn</p></div><div class="k4">Aa</div><div class="k5"><i></i><i></i><i></i><i></i></div><div class="k6"><img src="ib.webp" alt=""></div><div class="k7"><b>The Ibadan Hub</b><span>Ads and media</span></div><div class="k8"><img src="ib-k.webp" alt=""></div></div></div>',
+'<div style="position:absolute;inset:0;background:#0d0c0a"></div><div style="position:absolute;left:8%;top:9%;width:64%;height:120%;rotate:-5deg;background:#e9ddc0;color:#1b1712;padding:12px 16px"><p style="font:400 clamp(28px,3.4vw,46px)/1.05 UnifrakturMaguntia,Georgia,serif;text-align:center;border-bottom:4px double;margin:0 0 10px;padding-bottom:6px">Ibadan Gist</p><img src="n-gist.webp" alt="" style="position:static;width:100%"></div><span class="gb it" lang="yo">Ṣé o ti gbọ́?</span>'];
+const S=[['First service','Adverts','Trying to reach a wider audience in Ibadan?','Local reach that actually brings customers. We advertise your business on our pages, and we run Meta, TikTok and Google ads for it too.',['Page adverts','Meta ads','TikTok ads','Google ads']],
+['Second service','Event coverage','Have something happening in Ibadan?','Weddings, concerts, conferences, church programmes. We come with cameras, catch the best moments and post them while people are still talking.',['Photos','Highlights','Live updates']],
+['Third service','Videos and content','Want videos that make people stop scrolling?','No time to make content? We plan it, film it around the city and edit it into short videos for your page.',['Reels','Video ads','Business features']],
+['Fourth service','Branding','Need full branding assets for your business?','Logo, colours, guidelines and every asset, so people remember you after one look.',['Logo','Colours','Guidelines']],
+['Fifth service','Ibadan gist','Have a story the city should hear?','New places, good people, what is happening this weekend. Bring us your story and we tell the city.',['City news','Interviews','Partnerships']]];
+$('stops').innerHTML=S.map((s,i)=>`<article class="stop"><div><div class="pc">${pic[i]}</div><div class="t"><p class="n">${s[0]}</p><h3>${s[1]}</h3><p class="it q">${s[2]}</p><p>${s[3]}</p><ul>${s[4].map(x=>`<li>${x}</li>`).join('')}</ul></div></div></article>`).join('');
+document.querySelectorAll('.stop>div').forEach(d=>{const b=[];for(let i=0;i<=26;i++)b.push(`${100-i/26*100}% calc(100% - ${rr(0,13).toFixed(1)}px)`);const t=[];for(let i=0;i<=16;i++)t.push(`${i/16*100}% ${rr(0,5).toFixed(1)}px`);d.style.clipPath=`polygon(${[...t,...b].join()})`});
+document.querySelectorAll('.tz').forEach(t=>t.innerHTML=`<path d="M0 28${Array.from({length:91},(_,i)=>`L${(i/90*1000).toFixed(1)} ${rr(2,20).toFixed(1)}`).join('')}L1000 28Z"/>`);
+
+// ransom-note letters and torn clippings
+const F=['900 1em Archivo,Arial','800 1em Newsreader,Georgia','400 1em UnifrakturMaguntia,Georgia','italic 700 1em Newsreader,Georgia'],C=[['#ffd00a','#0d0c0a'],['#e4d8ba','#1b1712'],['#fff','#0d0c0a'],['#0d0c0a','#ffd00a'],['#a4532a','#fff']];
+let cn=0;const snip=(w,dark)=>{const f=F[(cn*3+1)%4===2&&/\d/.test(w)?0:(cn*3+1)%4],c=C[dark&&cn%5==3?0:cn%5];cn++;const j=()=>rr(0,6).toFixed(1);return`<span class="cut" style="font:${f};background:${c[0]};color:${c[1]};rotate:${rr(-5,5).toFixed(1)}deg;translate:0 ${rr(-5,5).toFixed(1)}px;clip-path:polygon(${j()}% ${j()}%,${100-j()}% ${j()}%,${100-j()}% ${100-j()}%,${j()}% ${100-j()}%)">${w}</span>`};
+$('wh').innerHTML='How we got here'.split(' ').map(w=>snip(w,1)).join('');
+const torn=(d)=>{const e=[],n=15;for(let i=0;i<n;i++)e.push(`${(i/n*100).toFixed(1)}% ${rr(0,d).toFixed(1)}px`);for(let i=0;i<n;i++)e.push(`calc(100% - ${rr(0,d).toFixed(1)}px) ${(i/n*100).toFixed(1)}%`);for(let i=0;i<n;i++)e.push(`${(100-i/n*100).toFixed(1)}% calc(100% - ${rr(0,d).toFixed(1)}px)`);for(let i=0;i<n;i++)e.push(`${rr(0,d).toFixed(1)}px ${(100-i/n*100).toFixed(1)}%`);return`polygon(${e.join()})`};
+$('cl').innerHTML=[
+['1829','A camp on the hills','Warriors from Oyo, Ife and Ijebu settle on these hills. Houses climb the slopes, markets open below them, and the camp becomes a town.','grid-column:1/8;--r:-1.6deg;--dx:-60px','<img src="n-1829.webp" alt="Old engraving of Ibadan, a hill covered in houses" loading="lazy"><small>Ibadan in the 1850s, from an old engraving.</small>'],
+['1929','Mapo Hall opens','Four years of building end with a town hall on top of Mapo Hill.','grid-column:8/13;margin:70px 0 0 -26px;--r:2.2deg;--dx:60px;--tl:55%;--tr:5deg','<img src="n-1929.webp" alt="Mapo Hall from above in newsprint" loading="lazy">'],
+['1948','The university arrives','University College, Ibadan opens. Today it is the University of Ibadan.','grid-column:1/5;margin-top:-10px;--r:1.8deg;--bg:#ffd00a;--dx:-60px;--tl:60%','<img src="n-1948.webp" alt="The main gate of the University of Ibadan in newsprint" loading="lazy">'],
+['1959','Ibadan goes on air','WNTV starts broadcasting on 31 October, the first television station in tropical Africa.','grid-column:5/9;margin:44px 0 0 14px;--r:-2.4deg;--bg:#a4532a;--fg:#fff;--tl:30%;--tr:3deg',''],
+['1965','Cocoa House rises','26 storeys, built with cocoa money. The tallest building in tropical Africa at the time.','grid-column:9/13;margin:-20px 0 0 20px;--r:1.4deg;--dx:60px','<img src="n-1965.webp" alt="Cocoa House in newsprint" loading="lazy" style="aspect-ratio:1/.8;object-fit:cover;object-position:50% 80%">'],
+['2026','The Circular Road opens its first stretch','In December, the first 32.2 km of the 110 km road around the city is commissioned. Your advert could be the next big thing on it.','grid-column:2/12;margin-top:-14px;--r:-.8deg;--bg:#26241f url(asphalt.webp);--fg:#fff;--tl:46%','<img src="n-2026.webp" alt="Kekes and cars on the road below Mapo Hall, in newsprint" loading="lazy"><small>Kekes on the road below Mapo Hall.</small>']
+].map(c=>`<article style="${c[3]}"><div class="o" style="clip-path:${torn(7)};padding:7px"><div class="p" style="clip-path:${torn(6)}"><div class="yr" aria-label="${c[0]}">${[...c[0]].map(x=>snip(x)).join('')}</div>${c[4]}<h3>${c[1]}</h3><p>${c[2]}</p></div></div></article>`).join('');
+
+// the road: built around wherever the cards land, then driven by scroll
+const rd=$('rd'),sec=$('road');let L=null,cur=null,face=1;
+const build=()=>{const W=sec.clientWidth,H=sec.clientHeight,b=sec.getBoundingClientRect(),m=W<=760,w=m?84:Math.min(170,W*.118),y0=$('stops').getBoundingClientRect().top-b.top+w*.8+36;
+let q=[[W/2,y0]];[...$('stops').children].forEach((e,i)=>{const cy=$('stops').offsetTop+e.offsetTop+e.offsetHeight/2,c=Math.min(W,1240+W*.1);q.push([i%2?W/2-c*(m?.4:.25):W/2+c*(m?.4:.25),cy])});q.push([W/2,H+40]);
+let d=`M${q[0]}`;for(let i=1;i<q.length;i++){const a=q[i-1],c=q[i],k=(c[1]-a[1])*.55;d+=`C${a[0]} ${a[1]+k} ${c[0]} ${c[1]-k} ${c}`}
+rd.setAttribute('viewBox',`0 0 ${W} ${H}`);
+const p=(s,sw,x='')=>`<path d="${d}" fill="none" stroke="${s}" stroke-width="${sw}" ${x}/>`,cc=(r,f,x='')=>`<circle cx="${W/2}" cy="${y0}" r="${w*r}" fill="${f}" ${x}/>`,pt=(id,s)=>`<pattern id="${id}" width="${s}" height="${s}" patternUnits="userSpaceOnUse"><image href="${id}.webp" width="${s}" height="${s}"/></pattern>`;
+rd.innerHTML=`<defs>${pt('asphalt',230)}${pt('earth',260)}</defs>`+p('#2a1c10',w*1.72,'opacity=".55"')+p('url(#earth)',w*1.46)+p('#0006',w*1.1)+p('url(#asphalt)',w)+p('#e9b90c',w*.9,'opacity=".9"')+p('url(#asphalt)',w*.865)+p('#e8e4da',w*.04,`stroke-dasharray="${w*.36} ${w*.3}" opacity=".85"`)+p('#ffd00a',w*.06,'id="dn"')+cc(1.02,'url(#earth)')+cc(.8,'url(#asphalt)')+cc(.74,'none',`stroke="#e9b90c" stroke-width="${w*.03}"`)+cc(.3,'url(#earth)',`stroke="#ffd00a" stroke-width="${w*.05}"`)+`<g id="tx"><ellipse cx="4" cy="12" rx="56" ry="42" fill="#0007"/><image id="kk" href="keke.webp" x="-60" y="-53" width="120" height="106"/></g>`;
+const dn=$('dn'),T=dn.getTotalLength(),n=300,tb=[];for(let i=0;i<=n;i++)tb.push(dn.getPointAtLength(T*i/n).y);
+dn.style.strokeDasharray=T;L={dn,T,tb,n,lo:w*1.15/T,m,k:w/170*.86};cur=null;step()};
+const want=()=>{const y=innerHeight*.56-sec.getBoundingClientRect().top;let i=L.tb.findIndex(v=>v>=y);if(i<0)i=L.n;if(i>0){const a=L.tb[i-1],b=L.tb[i];i=i-1+Math.min(1,Math.max(0,(y-a)/((b-a)||1)))}return Math.max(L.lo,Math.min(.985,i/L.n))*L.T};
+const step=()=>{if(!L)return;const t=want();cur=cur==null||still?t:cur+(t-cur)*.13;const a=L.dn.getPointAtLength(cur),b=L.dn.getPointAtLength(Math.min(L.T,cur+4)),an=Math.atan2(b.y-a.y,b.x-a.x)*57.2958;
+if(an>94)face=1;else if(an<86)face=-1; // the photo faces left, so mirror it when the road bends right
+const rot=face>0?an-195:an+15;L.dn.style.strokeDashoffset=L.T-cur;$('tx').setAttribute('transform',`translate(${a.x.toFixed(1)} ${a.y.toFixed(1)}) rotate(${rot.toFixed(1)}) scale(${(L.k*face).toFixed(3)} ${L.k.toFixed(3)})`);return Math.abs(t-cur)>.6};
+let on=false;const lay=[...document.querySelectorAll('.hero img')];
+const tick=()=>{const go=step();if(!still&&scrollY<innerHeight*1.2)lay.forEach(s=>s.style.transform=`translateY(${(scrollY*s.dataset.p*1.6).toFixed(1)}px)`);if(go)requestAnimationFrame(tick);else on=false};
+addEventListener('scroll',()=>{if(!on){on=true;requestAnimationFrame(tick)}},{passive:true});
+const rs=new ResizeObserver(build);rs.observe(sec);
+if(!still&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}),{rootMargin:'0px 0px -14% 0px'});document.querySelectorAll('.stop,.cl article').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('pre');io.observe(e)}})}
+
+// Ibadan sound: browsers only allow it after the first tap or key press, so start it then
+const au=$('au'),snd=$('snd');let quiet=false,hid=false;try{quiet=localStorage.getItem('ib-sound')=='off'}catch{}
+const face2=()=>{const p=!au.paused;snd.classList.toggle('on',p);snd.classList.toggle('off',quiet);snd.setAttribute('aria-pressed',p);snd.lastElementChild.textContent=p?'Pause sound':'Play sound'};
+const first=e=>{if(quiet||e.target.closest?.('#snd'))return;go()},ev=['pointerup','keydown','touchend'];
+const go=()=>{au.volume=0;const p=au.play();if(p)p.then(()=>{ev.forEach(x=>removeEventListener(x,first,true));const up=setInterval(()=>{au.volume=Math.min(.55,au.volume+.04);if(au.volume>=.55)clearInterval(up)},60)}).catch(()=>{})};
+snd.addEventListener('click',()=>{quiet=!au.paused;try{localStorage.setItem('ib-sound',quiet?'off':'on')}catch{}if(quiet)au.pause();else go();face2()});
+['play','pause'].forEach(x=>au.addEventListener(x,face2));document.addEventListener('visibilitychange',()=>{if(document.hidden&&!au.paused){hid=true;au.pause()}else if(!document.hidden&&hid){hid=false;go()}});
+face2();if(!quiet){ev.forEach(x=>addEventListener(x,first,true));go()}
+
+// the message
+$('need').innerHTML=['An advert','Event coverage','A video','Branding','A story or gist','Not sure yet'].map((n,i)=>`<label><input type="radio" name="need" id="n${i}" value="${n}"${i?'':' checked'}><span>${n}</span></label>`).join('');
+const say=()=>{const n=document.querySelector('[name=need]:checked').value,b=$('biz').value.trim(),m=$('more').value.trim();const t=`Ẹ ǹlẹ́, The Ibadan Hub.\n\n${b?`This is ${b}. `:''}${n=='Not sure yet'?'I want to reach people in Ibadan and need advice on where to start.':n[0]=='A'?`I need ${n[0].toLowerCase()+n.slice(1)}.`:`I need ${n.toLowerCase()}.`}${m?`\n\n${m}`:''}\n\nPlease send me your prices and next steps.`;$('ms').textContent=t;$('em').href='mailto:ibadanadverthub@gmail.com?subject='+encodeURIComponent('Enquiry'+(b?' from '+b:''))+'&body='+encodeURIComponent(t)};
+$('f').addEventListener('input',say);$('f').addEventListener('submit',e=>e.preventDefault());say();
+$('ig').addEventListener('click',()=>{const no=()=>{getSelection().selectAllChildren($('ms'));$('st').textContent='Your message is selected. Copy it, then paste it in our Instagram messages.'};try{navigator.clipboard.writeText($('ms').textContent).then(()=>$('st').textContent='Copied. On Instagram, tap Message and paste.',no)}catch{no()}});
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
