@@ -8,7 +8,7 @@ It is one plain web page with no build step. Open `index.html` in a browser to s
 
 - `index.html`: the whole page (text, styles and code)
 - `*.webp`, `logo.png`: pictures
-- `ibadan.mp3`: the radio-style sound, made for this site with computer voices
+- `ibadan.mp3`: the sound: "Oriki Ibadan" by Beriola (@beriola_ on TikTok), then an advert with computer voices
 
 ## Put it online with GitHub Pages
 
@@ -27,7 +27,8 @@ From Wikimedia Commons under [CC BY-SA 4.0](https://creativecommons.org/licenses
 
 From Unsplash, under the [Unsplash License](https://unsplash.com/license):
 
-- Ibadan road from the air: Godson Leonard
 - Event hall: Simply Thrilled
+
+Circular Road photos (`circular.webp`, `n-2026.webp`): from Facebook, recoloured. The sound and these photos belong to their owners and are not covered by the licences above.
 
 The engraving of Ibadan is from *Seventeen Years in the Yoruba Country* (public domain).

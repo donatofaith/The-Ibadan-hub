@@ -80,7 +80,7 @@ nav a{text-decoration:none}nav .lg{display:flex;align-items:center;gap:6px;margi
 .gb{position:absolute;right:5%;bottom:12%;background:var(--y);color:var(--k);padding:12px 22px 15px;border-radius:20px 20px 20px 0;font-size:clamp(25px,2.6vw,36px);line-height:1;rotate:3deg}
 @media(max-width:760px){.stop{width:86%}.stops{padding-top:270px;gap:170px}.stop>div{padding:11px 11px 32px}}
 </style>
-<section class="road" id="road"><svg id="rd" aria-hidden="true"></svg>
+<section class="road" id="road"><img class="cr" src="circular.webp" alt="The Circular Road in Ibadan, lit by streetlights at night"><svg id="rd" aria-hidden="true"></svg>
 <div class="hd"><h2>Start with us and reach your people</h2><p class="it">Each of our services is a way to reach Ibadan.</p></div>
 <div class="stops in" id="stops"></div></section>
 
@@ -139,7 +139,7 @@ details{max-width:640px}summary{cursor:pointer;padding:6px 0}details p{backgroun
 <div class="dm"><div class="to"><img src="logo.png" alt=""><span><b>theibadanhub</b><small>Your message to us</small></span></div><p class="ms" id="ms" aria-live="polite"></p><div class="row"><a class="btn" id="ig" href="https://www.instagram.com/theibadanhub/" target="_blank" rel="noopener">Copy and open Instagram</a><a class="btn o" id="em" href="mailto:ibadanadverthub@gmail.com">Send by email</a></div><small id="st" role="status">On Instagram, tap Message and paste. Our email is ibadanadverthub@gmail.com</small></div></div></section>
 <footer><p class="it bye" lang="yo">Ó dàbọ̀.</p><p>Ibadan business, Ibadan gist. Come and say hello before you go.</p>
 <div class="so in"><a href="https://www.instagram.com/theibadanhub/" target="_blank" rel="noopener"><b>Instagram</b><span>@theibadanhub</span></a><a href="https://www.facebook.com/theibadanhub" target="_blank" rel="noopener"><b>Facebook</b><span>The Ibadan Hub</span></a><a href="mailto:ibadanadverthub@gmail.com"><b>Email</b><span>ibadanadverthub@gmail.com</span></a></div>
-<div class="ae"><div class="c"><span>© 2026 The Ibadan Hub. Ibadan and beyond.</span><details><summary>Photo credits</summary><p>Mapo Hall, rooftops, road and keke: Ayorinde Ogundele. Cocoa House: Omoeko Media and Babbiedon. Mapo Hall columns: Comiconomist001. University gate: Lightshot1. All from Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, cropped, cut out and recoloured. Engraving of Ibadan from "Seventeen Years in the Yoruba Country", public domain. Ibadan road from the air: Godson Leonard, Unsplash. Event hall: Simply Thrilled, Unsplash. Radio sound: made for The Ibadan Hub with computer voices.</p></details><a href="#top">Back to the top</a></div></div></footer>
+<div class="ae"><div class="c"><span>© 2026 The Ibadan Hub. Ibadan and beyond.</span><details><summary>Credits</summary><p>Sound: "Oriki Ibadan" by Beriola, <a href="https://www.tiktok.com/@beriola_" target="_blank" rel="noopener">@beriola_ on TikTok</a>. The advert after it uses computer voices. Circular Road photos: from Facebook, recoloured. Mapo Hall, rooftops, road and keke: Ayorinde Ogundele. Cocoa House: Omoeko Media and Babbiedon. Mapo Hall columns: Comiconomist001. University gate: Lightshot1. All from Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, cropped, cut out and recoloured. Engraving of Ibadan from "Seventeen Years in the Yoruba Country", public domain. Event hall: Simply Thrilled, Unsplash.</p></details><a href="#top">Back to the top</a></div></div></footer>
 
 <style>
 /* phones: everything a size smaller, with room to spare when the phone's own text size is turned up */
@@ -155,6 +155,13 @@ nav{top:10px;width:calc(100% - 20px);padding:5px 5px 5px 8px;gap:8px}nav .lg{fle
 .book h2+p{font-size:15.5px;margin:12px 0 22px}.book input[type=text],.book textarea{min-height:48px;padding:11px 14px;margin-bottom:16px}.ch span{min-height:40px;padding:3px 14px;font-size:14px}.dm{border-radius:26px;padding:16px 16px 20px}.dm .ms{font-size:14.5px;padding:13px 15px;margin:18px 0 18px 10%;min-height:0}.dm>small{font-size:13.5px}
 footer{padding-top:48px}footer .bye{font-size:64px}footer .bye+p{font-size:16px}.so{border-radius:20px;margin-top:28px}.so a{padding:13px 18px}.so b{font-size:21px}.so span{font-size:14px}footer .ae{height:360px}footer .c{font-size:13.5px}
 }
+
+/* the real Circular Road opens the services section */
+.road{--ch:clamp(720px,72vw,1080px)}
+.cr{position:absolute;left:0;top:0;width:100%;height:var(--ch);object-fit:cover;object-position:50% 0;-webkit-mask:linear-gradient(#0000,#000 9%,#000 62%,#0000);mask:linear-gradient(#0000,#000 9%,#000 62%,#0000)}
+.road .hd{min-height:calc(var(--ch) - 250px)}.road .hd h2,.road .hd p{text-shadow:0 2px 18px #050a18}.stops{padding-top:330px}
+@media(max-width:820px){.road{--ch:max(620px,112vw)}.cr{top:34px;object-position:62% 0}.road .hd{min-height:calc(var(--ch) - 110px)}}
+@media(max-width:600px){.stops{padding-top:200px}}
 </style>
 <script>{
 const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -186,7 +193,7 @@ $('cl').innerHTML=[
 ['1948','The university arrives','University College, Ibadan opens. Today it is the University of Ibadan.','grid-column:1/5;margin-top:-10px;--r:1.8deg;--bg:#ffd00a;--dx:-60px;--tl:60%','<img src="n-1948.webp" alt="The main gate of the University of Ibadan in newsprint" loading="lazy">'],
 ['1959','Ibadan goes on air','WNTV starts broadcasting on 31 October, the first television station in tropical Africa.','grid-column:5/9;margin:44px 0 0 14px;--r:-2.4deg;--bg:#a4532a;--fg:#fff;--tl:30%;--tr:3deg',''],
 ['1965','Cocoa House rises','26 storeys, built with cocoa money. The tallest building in tropical Africa at the time.','grid-column:9/13;margin:-20px 0 0 20px;--r:1.4deg;--dx:60px','<img src="n-1965.webp" alt="Cocoa House in newsprint" loading="lazy" style="aspect-ratio:1/.8;object-fit:cover;object-position:50% 80%">'],
-['2026','The Circular Road opens its first stretch','In December, the first 32.2 km of the 110 km road around the city is commissioned. Your advert could be the next big thing on it.','grid-column:2/12;margin-top:-14px;--r:-.8deg;--bg:#26241f url(asphalt.webp);--fg:#fff;--tl:46%','<img src="n-2026.webp" alt="A long main road through Ibadan seen from the air, in newsprint" loading="lazy"><small>A main road in Ibadan, from the air. <a href="https://feedbackoysg.com/32-2-km-wing-of-rashidi-ladoja-circular-road/" target="_blank" rel="noopener">See the new Circular Road</a></small>']
+['2026','The Circular Road opens its first stretch','In December, the first 32.2 km of the 110 km road around the city is commissioned. Your advert could be the next big thing on it.','grid-column:2/12;margin-top:-14px;--r:-.8deg;--bg:#26241f url(asphalt.webp);--fg:#fff;--tl:46%','<img src="n-2026.webp" alt="The toll plaza on the Circular Road, in newsprint" loading="lazy"><small>The toll plaza on the Circular Road.</small>']
 ].map((c,i)=>`<article${i%5?'':' class="w"'} style="${c[3]}"><div class="o" style="clip-path:${torn(7)};padding:7px"><div class="p" style="clip-path:${torn(6)}"><div class="yr" aria-label="${c[0]}">${[...c[0]].map(x=>snip(x)).join('')}</div>${c[4]}<h3>${c[1]}</h3><p>${c[2]}</p></div></div></article>`).join('');
 
 // the road: built around wherever the cards land, then driven by scroll
@@ -216,7 +223,7 @@ const face2=()=>{const p=!au.paused;snd.classList.toggle('on',p);snd.classList.t
 const first=e=>{if(quiet||e.target.closest?.('#snd'))return;go()},ev=['pointerup','keydown','touchend'];
 const go=()=>{au.volume=0;const p=au.play();if(p)p.then(()=>{ev.forEach(x=>removeEventListener(x,first,true));const up=setInterval(()=>{au.volume=Math.min(.7,au.volume+.06);if(au.volume>=.7)clearInterval(up)},60)}).catch(()=>{})};
 snd.addEventListener('click',()=>{quiet=!au.paused;try{localStorage.setItem('ib-sound',quiet?'off':'on')}catch{}if(quiet)au.pause();else go();face2()});
-au.addEventListener('ended',()=>{au.currentTime=2.45;au.play().catch(()=>{})});['play','pause'].forEach(x=>au.addEventListener(x,face2));document.addEventListener('visibilitychange',()=>{if(document.hidden&&!au.paused){hid=true;au.pause()}else if(!document.hidden&&hid){hid=false;go()}});
+au.addEventListener('ended',()=>{au.currentTime=0;au.play().catch(()=>{})});['play','pause'].forEach(x=>au.addEventListener(x,face2));document.addEventListener('visibilitychange',()=>{if(document.hidden&&!au.paused){hid=true;au.pause()}else if(!document.hidden&&hid){hid=false;go()}});
 face2();if(!quiet){ev.forEach(x=>addEventListener(x,first,true));go()}
 
 // keep the big title inside the screen, even when a phone enlarges all text
