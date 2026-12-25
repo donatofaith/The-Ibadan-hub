@@ -8,7 +8,7 @@ It is one plain web page with no build step. Open `index.html` in a browser to s
 
 - `index.html`: the whole page (text, styles and code)
 - `*.webp`, `logo.png`: pictures
-- `ibadan.mp3`: the background sound
+- `ibadan.mp3`: the radio-style sound, made for this site with computer voices
 
 ## Put it online with GitHub Pages
 
@@ -18,12 +18,16 @@ It is one plain web page with no build step. Open `index.html` in a browser to s
 
 ## Photo credits
 
-All from Wikimedia Commons under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped, cut out and recoloured. The edited photos are shared under the same licence. Keep these credits, on the site too.
+From Wikimedia Commons under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped, cut out and recoloured. The edited photos are shared under the same licence. Keep these credits, on the site too.
 
 - Mapo Hall from the air, rooftops, road and keke: Ayorinde Ogundele
 - Cocoa House: Omoeko Media, Babbiedon
 - Mapo Hall columns: Comiconomist001
 - University of Ibadan gate: Lightshot1
-- Yoruba wedding: Fhadekhemmy
+
+From Unsplash, under the [Unsplash License](https://unsplash.com/license):
+
+- Ibadan road from the air: Godson Leonard
+- Event hall: Simply Thrilled
 
 The engraving of Ibadan is from *Seventeen Years in the Yoruba Country* (public domain).
