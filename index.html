@@ -198,6 +198,17 @@ footer{padding-top:48px}footer .bye{font-size:64px}footer .bye+p{font-size:16px}
 footer .ae{height:auto;min-height:460px;display:flex;flex-direction:column;justify-content:flex-end}footer .ae .c{position:relative;left:auto;right:auto;bottom:auto;padding:150px max(5vw,18px) 20px}footer .ae details a{display:inline;min-height:0;padding:0}
 @media(max-width:600px){footer .ae{min-height:360px}}
 </style>
+<style>
+/* phones: Services and Our city sit on their own row inside the menu bar */
+@media(max-width:720px){
+nav{flex-wrap:wrap;row-gap:0;border-radius:27px}nav .lg{flex:1 1 0}
+nav::after{content:"";order:4;flex:0 0 100%;height:1px;margin-top:5px;background:#ffffff2b}
+nav>a:not(.lg):not(.btn){display:flex;align-items:center;justify-content:center;order:5;flex:1 1 0;min-height:36px;color:#fff;font-weight:700;font-size:14px}
+nav>a[href="#city"]{box-shadow:-1px 0 0 #ffffff2b}nav>a:not(.lg):not(.btn).on{color:var(--y)}
+.hero{--y:calc(106px + var(--t)*.98)}.hero h1{top:106px}html{scroll-padding-top:84px}
+}
+@media(min-width:601px) and (max-width:720px){.hero{--y:calc(120px + var(--t)*.98)}.hero h1{top:120px}}
+</style>
 <script>{
 const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let sd=7;const R=()=>(sd=(sd*16807)%2147483647)/2147483647,rr=(a,b)=>a+R()*(b-a);
@@ -270,6 +281,9 @@ const size=()=>{enter.style.setProperty('--fit',1);const b=enter.getBoundingClie
 enter.addEventListener('click',()=>{if(gate.classList.contains('go'))return;try{sessionStorage.setItem('ib-in','1')}catch{}gate.classList.add('go');arrive();
 setTimeout(()=>{root.classList.remove('gated');rest.forEach(e=>e.inert=false);gate.remove();removeEventListener('resize',size)},still?250:2600)})
 }else arrive();
+
+// light up the menu link of the section on screen
+const tabs=['road','city'].map(i=>[$(i),document.querySelector(`nav a[href="#${i}"]`)]).filter(t=>t[0]&&t[1]),mark=()=>tabs.forEach(([e,l])=>{const r=e.getBoundingClientRect(),y=innerHeight*.4;l.classList.toggle('on',r.top<=y&&r.bottom>y)});addEventListener('scroll',mark,{passive:true});mark();
 
 // keep the big title inside the screen, even when a phone enlarges all text
 const h1=document.querySelector('.hero h1'),fit=()=>{h1.style.setProperty('--fit',1);const r=document.createRange();r.selectNodeContents(h1);const w=r.getBoundingClientRect().width,m=h1.clientWidth*.93;if(w>m)h1.style.setProperty('--fit',(m/w).toFixed(3))};fit();document.fonts?.ready.then(fit);addEventListener('resize',fit);
