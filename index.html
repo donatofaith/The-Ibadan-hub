@@ -35,7 +35,7 @@ nav a{text-decoration:none}nav .lg{display:flex;align-items:center;gap:6px;margi
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#b9750026 1.1px,#0000 1.5px) 0 0/7px 7px}
 .hero img{position:absolute;max-width:none;left:50%;transform:translate(-50%,0);will-change:transform}
 /* the word sits in its own space above the buildings, on every screen */
-.hero h1{position:absolute;z-index:1;top:82px;left:0;right:0;text-align:center;color:var(--k);font-weight:900;font-stretch:118%;font-size:var(--t);line-height:1.12;letter-spacing:-.045em;white-space:nowrap}
+.hero h1{position:absolute;z-index:1;top:82px;left:0;right:0;text-align:center;color:var(--k);font-weight:900;font-stretch:118%;font-size:calc(var(--t)*var(--fit,1));line-height:1.12;letter-spacing:-.045em;white-space:nowrap}
 .i-c{z-index:4;height:calc(var(--s)*.62);top:calc(var(--y) + var(--s)*.01);margin-left:min(31vw,calc(var(--h)*.46));-webkit-mask:linear-gradient(#000 84%,#0000);mask:linear-gradient(#000 84%,#0000)}
 .i-r{z-index:3;width:max(100%,calc(var(--h)*1.75));top:calc(var(--y) + var(--s)*.17)}
 .i-m{z-index:4;height:calc(var(--s)*.52);top:calc(var(--y) + var(--s)*.02);filter:drop-shadow(0 14px 14px #2a120699)}
@@ -141,6 +141,21 @@ details{max-width:640px}summary{cursor:pointer;padding:6px 0}details p{backgroun
 <div class="so in"><a href="https://www.instagram.com/theibadanhub/" target="_blank" rel="noopener"><b>Instagram</b><span>@theibadanhub</span></a><a href="https://www.facebook.com/theibadanhub" target="_blank" rel="noopener"><b>Facebook</b><span>The Ibadan Hub</span></a><a href="mailto:ibadanadverthub@gmail.com"><b>Email</b><span>ibadanadverthub@gmail.com</span></a></div>
 <div class="ae"><div class="c"><span>© 2026 The Ibadan Hub. Ibadan and beyond.</span><details><summary>Photo credits</summary><p>Mapo Hall, rooftops, road and keke: Ayorinde Ogundele. Cocoa House: Omoeko Media and Babbiedon. Mapo Hall columns: Comiconomist001. University gate: Lightshot1. All from Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, cropped, cut out and recoloured. Engraving of Ibadan from "Seventeen Years in the Yoruba Country", public domain. Ibadan road from the air: Godson Leonard, Unsplash. Event hall: Simply Thrilled, Unsplash. Radio sound: made for The Ibadan Hub with computer voices.</p></details><a href="#top">Back to the top</a></div></div></footer>
 
+<style>
+/* phones: everything a size smaller, with room to spare when the phone's own text size is turned up */
+@media(max-width:600px){
+body{font-size:15px;line-height:1.5}.band{padding:52px 16px}h2{font-size:clamp(28px,8.6vw,36px)}.btn{min-height:46px;font-size:15px;padding:8px 20px}
+nav{top:10px;width:calc(100% - 20px);padding:5px 5px 5px 8px;gap:8px}nav .lg{flex:1 1 0;font-size:14px;gap:4px;margin:0}nav .lg span{overflow:hidden;text-overflow:ellipsis}nav img{width:36px;height:36px;flex:none}nav .btn{flex:none;min-height:40px;font-size:13.5px;padding:6px 14px}#snd{flex:none;width:40px;min-height:40px;margin:0}
+.hero{--y:calc(66px + var(--t)*.98)}.hero h1{top:66px}.cp .it{font-size:clamp(24px,8vw,34px)}.cp p+p{font-size:15px;margin-top:8px}
+.tp{height:104px}.tp .a{top:34px;font-size:14px;padding:6px 0}.tp .b{top:30px;font-size:16px;padding:9px 0}
+.road{padding:44px 16px 150px}.road .hd p{font-size:18px;margin-top:12px}.stops{padding-top:215px;gap:104px}.stop{width:72%;filter:drop-shadow(0 10px 12px #000a)}.stop.pre{filter:none}.stop>div{padding:8px 8px 24px}.stop .t{padding:13px 6px 0}.stop h3{font-size:22px}.stop .n{font-size:13px;margin-bottom:3px}.stop .q{font-size:17.5px;margin:7px 0 6px}.stop .t p:not(.n):not(.q){font-size:14px;line-height:1.45}.stop ul{margin-top:10px;gap:5px}.stop li{font-size:12.5px;padding:2px 9px}
+.vf{inset:10px;background-size:22px 3px,3px 22px,22px 3px,3px 22px,22px 3px,3px 22px,22px 3px,3px 22px}.vf b{left:10px;bottom:8px;font-size:12px}.vf b::before{width:9px;height:9px}.ph{border-radius:18px;padding:5px}.ph div{border-radius:13px}.ph i{width:44px;height:44px}.ph i::after{left:17px;top:13px;border-width:9px 0 9px 14px}.gb{font-size:19px;padding:8px 14px 10px}.k3 p{font-size:20px}.k4{font-size:20px}.k7{font-size:7px}
+.city{padding-top:56px;margin-top:-40px}.mh p:first-child{font-size:clamp(34px,11vw,46px)}.dl{font-size:13px;margin-top:8px;padding-top:6px}.city h2{font-size:clamp(30px,9.6vw,40px);margin:22px 0 18px}.fp{gap:20px}.fp p{font-size:16px}.fp .dc::first-letter{font-size:58px}figcaption{font-size:14px}.ad{padding:18px 16px!important;gap:12px}.ad b{font-size:27px}.ad p{font-size:15px!important}
+.wall{padding-top:72px}.wall h2{margin-bottom:38px;gap:8px 10px}.cl{gap:32px 0}.cl article{width:88%}.cl article:nth-child(even){justify-self:end}.cl .p{padding:22px 17px 22px}.yr{font-size:36px;margin-bottom:11px}.cl article::after{width:84px;height:24px;top:-10px}.cl h3{font-size:22px;margin-bottom:7px}.cl p{font-size:15px}.cl img{margin-bottom:11px}.cl small{font-size:13px;margin:-4px 0 9px}
+.book h2+p{font-size:15.5px;margin:12px 0 22px}.book input[type=text],.book textarea{min-height:48px;padding:11px 14px;margin-bottom:16px}.ch span{min-height:40px;padding:3px 14px;font-size:14px}.dm{border-radius:26px;padding:16px 16px 20px}.dm .ms{font-size:14.5px;padding:13px 15px;margin:18px 0 18px 10%;min-height:0}.dm>small{font-size:13.5px}
+footer{padding-top:48px}footer .bye{font-size:64px}footer .bye+p{font-size:16px}.so{border-radius:20px;margin-top:28px}.so a{padding:13px 18px}.so b{font-size:21px}.so span{font-size:14px}footer .ae{height:360px}footer .c{font-size:13.5px}
+}
+</style>
 <script>{
 const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let sd=7;const R=()=>(sd=(sd*16807)%2147483647)/2147483647,rr=(a,b)=>a+R()*(b-a);
@@ -177,8 +192,8 @@ $('cl').innerHTML=[
 // the road: built around wherever the cards land, then driven by scroll
 const rd=$('rd'),sec=$('road');let L=null,cur=null,face=1;
 const lamps=w=>{const g=document.createElementNS('http://www.w3.org/2000/svg','path');g.setAttribute('d',D);const T=g.getTotalLength(),n=Math.floor(T/(w*1.55));let pool='',post='';for(let i=1;i<n;i++){const t=(i+.35)/n*T,a=g.getPointAtLength(t),b=g.getPointAtLength(t+3),an=Math.atan2(b.y-a.y,b.x-a.x),s=i%2?1:-1,x=-Math.sin(an)*s,y=Math.cos(an)*s,f=k=>(a.x+x*w*k).toFixed(1)+' '+(a.y+y*w*k).toFixed(1),c=k=>`cx="${(a.x+x*w*k).toFixed(1)}" cy="${(a.y+y*w*k).toFixed(1)}"`;pool+=`<circle ${c(.2)} r="${w*.95}" fill="url(#gl)"/>`;post+=`<path d="M${f(.66)}L${f(.36)}" stroke="#aab0b8" stroke-width="${w*.028}" stroke-linecap="round"/><circle ${c(.66)} r="${w*.04}" fill="#5d636b"/><circle ${c(.36)} r="${w*.05}" fill="#fff6cf"/>`}return pool+post};let D='';
-const build=()=>{const W=sec.clientWidth,H=sec.clientHeight,b=sec.getBoundingClientRect(),m=W<=760,w=m?84:Math.min(170,W*.118),y0=$('stops').getBoundingClientRect().top-b.top+w*.8+36;
-let q=[[W/2,y0]];[...$('stops').children].forEach((e,i)=>{const cy=$('stops').offsetTop+e.offsetTop+e.offsetHeight/2,c=Math.min(W,1240+W*.1);q.push([i%2?W/2-c*(m?.4:.25):W/2+c*(m?.4:.25),cy])});q.push([W/2,H+40]);
+const build=()=>{const W=sec.clientWidth,H=sec.clientHeight,b=sec.getBoundingClientRect(),m=W<=760,w=m?(W<=600?74:84):Math.min(170,W*.118),y0=$('stops').getBoundingClientRect().top-b.top+w*.8+36;
+let q=[[W/2,y0]];[...$('stops').children].forEach((e,i)=>{const cy=$('stops').offsetTop+e.offsetTop+e.offsetHeight/2,c=Math.min(W,1240+W*.1),f=W<=600?.355:m?.4:.25;q.push([i%2?W/2-c*f:W/2+c*f,cy])});q.push([W/2,H+40]);
 let d=`M${q[0]}`;for(let i=1;i<q.length;i++){const a=q[i-1],c=q[i],k=(c[1]-a[1])*.55;d+=`C${a[0]} ${a[1]+k} ${c[0]} ${c[1]-k} ${c}`}
 D=d;rd.setAttribute('viewBox',`0 0 ${W} ${H}`);
 const p=(s,sw,x='')=>`<path d="${d}" fill="none" stroke="${s}" stroke-width="${sw}" ${x}/>`,cc=(r,f,x='')=>`<circle cx="${W/2}" cy="${y0}" r="${w*r}" fill="${f}" ${x}/>`,pt=(id,s)=>`<pattern id="${id}" width="${s}" height="${s}" patternUnits="userSpaceOnUse"><image href="${id}.webp" width="${s}" height="${s}"/></pattern>`;
@@ -203,6 +218,9 @@ const go=()=>{au.volume=0;const p=au.play();if(p)p.then(()=>{ev.forEach(x=>remov
 snd.addEventListener('click',()=>{quiet=!au.paused;try{localStorage.setItem('ib-sound',quiet?'off':'on')}catch{}if(quiet)au.pause();else go();face2()});
 au.addEventListener('ended',()=>{au.currentTime=2.45;au.play().catch(()=>{})});['play','pause'].forEach(x=>au.addEventListener(x,face2));document.addEventListener('visibilitychange',()=>{if(document.hidden&&!au.paused){hid=true;au.pause()}else if(!document.hidden&&hid){hid=false;go()}});
 face2();if(!quiet){ev.forEach(x=>addEventListener(x,first,true));go()}
+
+// keep the big title inside the screen, even when a phone enlarges all text
+const h1=document.querySelector('.hero h1'),fit=()=>{h1.style.setProperty('--fit',1);const r=document.createRange();r.selectNodeContents(h1);const w=r.getBoundingClientRect().width,m=h1.clientWidth*.93;if(w>m)h1.style.setProperty('--fit',(m/w).toFixed(3))};fit();document.fonts?.ready.then(fit);addEventListener('resize',fit);
 
 // the message
 $('need').innerHTML=['An advert','Event coverage','A video','Branding','A story or gist','Not sure yet'].map((n,i)=>`<label><input type="radio" name="need" id="n${i}" value="${n}"${i?'':' checked'}><span>${n}</span></label>`).join('');
