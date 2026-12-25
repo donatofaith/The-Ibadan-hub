@@ -8,7 +8,7 @@ It is one plain web page with no build step. Open `index.html` in a browser to s
 
 - `index.html`: the whole page (text, styles and code)
 - `*.webp`, `logo.png`: pictures
-- `ibadan.mp3`: the sound: "Oriki Ibadan" by Beriola (@beriola_ on TikTok), then an advert with computer voices
+- `ibadan.mp3`: the sound: an advert with computer voices, then "Oriki Ibadan" by Beriola (@beriola_ on TikTok)
 
 ## Put it online with GitHub Pages
 
@@ -29,6 +29,6 @@ From Unsplash, under the [Unsplash License](https://unsplash.com/license):
 
 - Event hall: Simply Thrilled
 
-Circular Road photos (`circular.webp`, `n-2026.webp`): from Facebook, recoloured. The sound and these photos belong to their owners and are not covered by the licences above.
+Circular Road photos (`circular.webp`, `n-2026.webp`): from Facebook, recoloured. The sound and these photos are used with permission, belong to their owners and are not covered by the licences above.
 
 The engraving of Ibadan is from *Seventeen Years in the Yoruba Country* (public domain).

@@ -27,7 +27,7 @@ nav a{text-decoration:none}nav .lg{display:flex;align-items:center;gap:6px;margi
 @media(max-width:400px){nav .lg{font-size:15px}nav .btn{padding:8px 14px}nav{gap:16px}}@media(max-width:359px){nav .lg span{position:absolute;clip-path:inset(50%)}}
 </style>
 <nav aria-label="Main"><a class="lg" href="#top"><img src="logo.png" alt=""><span>The Ibadan Hub</span></a><a href="#road">Services</a><a href="#city">Our city</a><button id="snd" type="button" aria-pressed="false"><i><b></b></i><span>Play sound</span></button><a class="btn" href="#book">Advertise</a></nav>
-<audio id="au" src="ibadan.mp3" preload="metadata"></audio>
+<audio id="au" src="ibadan.mp3" preload="auto"></audio>
 
 <style>
 .hero{--h:clamp(590px,100vh,1100px);--t:min(19vw,calc(var(--h)*.265));--y:calc(80px + var(--t)*.98);--s:calc(var(--h) - var(--y));position:relative;height:var(--h);overflow:hidden;overflow:clip;background:linear-gradient(#ffd00a 25%,#ffb51c 60%);color:#fff}
@@ -139,7 +139,7 @@ details{max-width:640px}summary{cursor:pointer;padding:6px 0}details p{backgroun
 <div class="dm"><div class="to"><img src="logo.png" alt=""><span><b>theibadanhub</b><small>Your message to us</small></span></div><p class="ms" id="ms" aria-live="polite"></p><div class="row"><a class="btn" id="ig" href="https://www.instagram.com/theibadanhub/" target="_blank" rel="noopener">Copy and open Instagram</a><a class="btn o" id="em" href="mailto:ibadanadverthub@gmail.com">Send by email</a></div><small id="st" role="status">On Instagram, tap Message and paste. Our email is ibadanadverthub@gmail.com</small></div></div></section>
 <footer><p class="it bye" lang="yo">Ó dàbọ̀.</p><p>Ibadan business, Ibadan gist. Come and say hello before you go.</p>
 <div class="so in"><a href="https://www.instagram.com/theibadanhub/" target="_blank" rel="noopener"><b>Instagram</b><span>@theibadanhub</span></a><a href="https://www.facebook.com/theibadanhub" target="_blank" rel="noopener"><b>Facebook</b><span>The Ibadan Hub</span></a><a href="mailto:ibadanadverthub@gmail.com"><b>Email</b><span>ibadanadverthub@gmail.com</span></a></div>
-<div class="ae"><div class="c"><span>© 2026 The Ibadan Hub. Ibadan and beyond.</span><details><summary>Credits</summary><p>Sound: "Oriki Ibadan" by Beriola, <a href="https://www.tiktok.com/@beriola_" target="_blank" rel="noopener">@beriola_ on TikTok</a>. The advert after it uses computer voices. Circular Road photos: from Facebook, recoloured. Mapo Hall, rooftops, road and keke: Ayorinde Ogundele. Cocoa House: Omoeko Media and Babbiedon. Mapo Hall columns: Comiconomist001. University gate: Lightshot1. All from Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, cropped, cut out and recoloured. Engraving of Ibadan from "Seventeen Years in the Yoruba Country", public domain. Event hall: Simply Thrilled, Unsplash.</p></details><a href="#top">Back to the top</a></div></div></footer>
+<div class="ae"><div class="c"><span>© 2026 The Ibadan Hub. Ibadan and beyond.</span><details><summary>Credits</summary><p>Sound: "Oriki Ibadan" by Beriola, <a href="https://www.tiktok.com/@beriola_" target="_blank" rel="noopener">@beriola_ on TikTok</a>. The advert before it uses computer voices. Circular Road photos: from Facebook, recoloured. Mapo Hall, rooftops, road and keke: Ayorinde Ogundele. Cocoa House: Omoeko Media and Babbiedon. Mapo Hall columns: Comiconomist001. University gate: Lightshot1. All from Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, cropped, cut out and recoloured. Engraving of Ibadan from "Seventeen Years in the Yoruba Country", public domain. Event hall: Simply Thrilled, Unsplash.</p></details><a href="#top">Back to the top</a></div></div></footer>
 
 <style>
 /* phones: everything a size smaller, with room to spare when the phone's own text size is turned up */
@@ -221,12 +221,13 @@ const rs=new ResizeObserver(build);rs.observe(sec);
 if(!still&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}),{rootMargin:'0px 0px -14% 0px'});document.querySelectorAll('.stop,.cl article').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('pre');io.observe(e)}})}
 
 // Ibadan sound: browsers only allow it after the first tap or key press, so start it then
-const au=$('au'),snd=$('snd');let quiet=false,hid=false;try{quiet=localStorage.getItem('ib-sound')=='off'}catch{}
+const au=$('au'),snd=$('snd');let quiet=false,hid=false;try{quiet=sessionStorage.getItem('ib-sound')=='off'}catch{}
 const face2=()=>{const p=!au.paused;snd.classList.toggle('on',p);snd.classList.toggle('off',quiet);snd.setAttribute('aria-pressed',p);snd.lastElementChild.textContent=p?'Pause sound':'Play sound'};
-const first=e=>{if(quiet||e.target.closest?.('#snd'))return;go()},ev=['pointerup','keydown','touchend'];
-const go=()=>{au.volume=0;const p=au.play();if(p)p.then(()=>{ev.forEach(x=>removeEventListener(x,first,true));const up=setInterval(()=>{au.volume=Math.min(.7,au.volume+.06);if(au.volume>=.7)clearInterval(up)},60)}).catch(()=>{})};
-snd.addEventListener('click',()=>{quiet=!au.paused;try{localStorage.setItem('ib-sound',quiet?'off':'on')}catch{}if(quiet)au.pause();else go();face2()});
+const first=e=>{if(quiet||e.target.closest?.('#snd'))return;go()},ev=['pointerup','keydown','touchend','click'];
+const go=()=>{au.volume=au.paused?.25:au.volume;const p=au.play();if(p)p.then(()=>{ev.forEach(x=>removeEventListener(x,first,true));const up=setInterval(()=>{au.volume=Math.min(.7,au.volume+.06);if(au.volume>=.7)clearInterval(up)},60)}).catch(()=>{})};
+snd.addEventListener('click',()=>{quiet=!au.paused;try{sessionStorage.setItem('ib-sound',quiet?'off':'on')}catch{}if(quiet)au.pause();else go();face2()});
 au.addEventListener('ended',()=>{au.currentTime=0;au.play().catch(()=>{})});['play','pause'].forEach(x=>au.addEventListener(x,face2));document.addEventListener('visibilitychange',()=>{if(document.hidden&&!au.paused){hid=true;au.pause()}else if(!document.hidden&&hid){hid=false;go()}});
+// starts by itself on arrival; where the browser refuses, the first tap anywhere starts it
 face2();if(!quiet){ev.forEach(x=>addEventListener(x,first,true));go()}
 
 // keep the big title inside the screen, even when a phone enlarges all text
