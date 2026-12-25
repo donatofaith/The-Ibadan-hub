@@ -29,6 +29,6 @@ From Unsplash, under the [Unsplash License](https://unsplash.com/license):
 
 - Event hall: Simply Thrilled
 
-Circular Road photos (`circular.webp`, `n-2026.webp`): from Facebook, recoloured. The sound and these photos are used with permission, belong to their owners and are not covered by the licences above.
+Circular Road photos (`circular.webp`, `tollgate.webp`, `n-2026.webp`): from Facebook, recoloured. The sound and these photos are used with permission, belong to their owners and are not covered by the licences above.
 
 The engraving of Ibadan is from *Seventeen Years in the Yoruba Country* (public domain).
