@@ -162,6 +162,9 @@ footer{padding-top:48px}footer .bye{font-size:64px}footer .bye+p{font-size:16px}
 .road .hd{min-height:calc(var(--ch) - 250px)}.road .hd h2,.road .hd p{text-shadow:0 2px 18px #050a18}.stops{padding-top:330px}
 @media(max-width:820px){.road{--ch:max(620px,112vw)}.cr{top:34px;object-position:62% 0}.road .hd{min-height:calc(var(--ch) - 110px)}}
 @media(max-width:600px){.stops{padding-top:200px}}
+/* the footer photo grows when the credits are opened */
+footer .ae{height:auto;min-height:460px;display:flex;flex-direction:column;justify-content:flex-end}footer .ae .c{position:relative;left:auto;right:auto;bottom:auto;padding:150px max(5vw,18px) 20px}footer .ae details a{display:inline;min-height:0;padding:0}
+@media(max-width:600px){footer .ae{min-height:360px}}
 </style>
 <script>{
 const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
